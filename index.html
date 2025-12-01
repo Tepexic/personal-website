@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jesús Velázquez — Personal Website (retro)</title>
+    <meta name="description" content="Sitio personal retro - Jesús Velázquez, Software Engineer — proyectos, contacto y banderas Y2K/Netscape." />
+
+    <!-- Google Fonts (retro + monospace) -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="topbar">
+        <div class="banner-left">
+          <img src="assets/images/banner-y2k.svg" alt="Y2K Warning Banner" class="banner-img">
+        </div>
+        <div class="site-title">
+          <h1>Jesús Velázquez</h1>
+          <p class="subtitle">Software Engineer — he/him — Mexico (UTC-6)</p>
+        </div>
+        <div class="banner-right">
+          <img src="assets/images/banner-netscape.svg" alt="Netscape & Retro Ad" class="banner-img">
+        </div>
+      </header>
+
+      <nav class="topnav">
+        <a href="#about">Sobre mí</a>
+        <a href="#projects">Proyectos</a>
+        <a href="#guestbook">Guestbook</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="track">
+          ⚠️ Y2K advisory: check timestamp • Netscape nostalgia sale • WARNING: vintage content • site best viewed in 800x600 • ⚠️ 
+          ⚠️ Y2K advisory: check timestamp • Netscape nostalgia sale • WARNING: vintage content • site best viewed in 800x600 • ⚠️ 
+        </div>
+      </div>
+
+      <main class="main-grid">
+        <section id="about" class="panel about">
+          <h2>Sobre mí</h2>
+          <p class="lead">Jesús Velázquez — Software Engineer</p>
+          <ul class="info">
+            <li><strong>Correo:</strong> <a href="mailto:maple.view253@eagereverest.com">maple.view253@eagereverest.com</a></li>
+            <li><strong>Ubicación:</strong> México (UTC-6)</li>
+            <li><strong>Pronombres:</strong> he/him</li>
+          </ul>
+
+          <hr class="retro-rule">
+
+          <p>Bienvenido a mi rincón personal con estética retro — una reinterpretación moderna de los sitios de los 90s y principio de los 2000s. Aquí muestro algunos proyectos públicos y herramientas interesantes.</p>
+        </section>
+
+        <section id="projects" class="panel projects">
+          <h2>Proyectos destacables</h2>
+          <div class="project-list">
+            <article class="project">
+              <h3>LaTex Thesis Template</h3>
+              <p class="proj-desc">Plantilla LaTeX open-source para tesis universitarias (fork de Cambridge), ampliada a dos universidades adicionales.</p>
+              <p class="tech">📦 LaTeX</p>
+              <p class="links">:octocat: <a href="https://github.com/Tepexic/Tesis-UNAM" target="_blank">github.com/Tepexic/Tesis-UNAM</a></p>
+            </article>
+
+            <article class="project">
+              <h3>Consulta Popular</h3>
+              <p class="proj-desc">Aplicación descentralizada full-stack para imitar una consulta popular sobre mandato presidencial — smart contract desplegado en Rinkeby.</p>
+              <p class="tech">📦 Vue.js · TailwindCSS · Javascript · HardHat · Solana</p>
+              <p class="links">🔗 <a href="https://consulta-popular.netlify.app" target="_blank">consulta-popular.netlify.app</a> • :octocat: <a href="https://github.com/Tepexic/consulta-popular" target="_blank">github.com/Tepexic/consulta-popular</a></p>
+            </article>
+
+            <article class="project">
+              <h3>Tip Calculator PWA</h3>
+              <p class="proj-desc">PWA de calculadora de propinas hecha en Vue con sliders para % de propina y número de personas.</p>
+              <p class="tech">📦 Vue.js · TailwindCSS · Local Storage · PWA</p>
+              <p class="links">🔗 <a href="https://propina.netlify.app" target="_blank">propina.netlify.app</a> • :octocat: <a href="https://github.com/Tepexic/tip-calculator-vue-pwa" target="_blank">github.com/Tepexic/tip-calculator-vue-pwa</a></p>
+            </article>
+          </div>
+        </section>
+
+        <aside class="panel sidebar">
+          <div class="widget hits">
+            <h4>Hit counter</h4>
+            <div id="hitcount">—</div>
+          </div>
+
+          <div class="widget underconstruction">
+            <p>⚠️ <strong>Under construction</strong> — site retro en reinterpretación moderna</p>
+          </div>
+
+          <div class="widget links">
+            <h4>Enlaces retro</h4>
+            <ul>
+              <li><a href="#">Donate (GeoCities-era)</a></li>
+              <li><a href="#">Old log (txt)</a></li>
+            </ul>
+          </div>
+        </aside>
+
+        <section id="guestbook" class="panel guestbook">
+          <h2>Guestbook</h2>
+          <form id="guestbook-form">
+            <label for="name">Nombre</label>
+            <input id="name" name="name" placeholder="Tu nombre" required>
+
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" placeholder="Deja un mensaje" rows="3" required></textarea>
+
+            <div class="form-row">
+              <button type="submit">Firmar guestbook</button>
+              <button id="clear-guestbook" type="button" class="danger">Borrar</button>
+            </div>
+          </form>
+
+          <div id="guestbook-entries" class="entries"></div>
+        </section>
+
+        <section id="contact" class="panel contact">
+          <h2>Contacto</h2>
+          <p>Email: <a href="mailto:maple.view253@eagereverest.com">maple.view253@eagereverest.com</a></p>
+          <p>Si quieres colaborar o tienes una idea, ¡escríbeme!</p>
+        </section>
+
+      </main>
+
+      <footer class="site-footer">
+        <p>© 2025 Jesús Velázquez — estilo retro-modernizado (90s / early 2000s) · Deploy: GitHub Pages</p>
+        <p><small>Built with ❤️, HTML, CSS y JS — responsive & accessible</small></p>
+      </footer>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

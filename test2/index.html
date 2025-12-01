@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jesús Velázquez — Personal Website (retro)</title>
+    <meta name="description" content="Retro personal site - Jesús Velázquez, Software Engineer — projects, contact and Y2K/Netscape banners." />
+
+    <!-- Self-hosted fonts (retro + monospace) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="topbar">
+        <div class="banner-left">
+          <img src="assets/images/banner-y2k.svg" alt="Y2K Warning Banner" class="banner-img">
+        </div>
+        <div class="site-title">
+          <h1>Jesús Velázquez</h1>
+          <p class="subtitle">Software Engineer — he/him — Mexico (UTC-6)</p>
+        </div>
+        <div class="banner-right">
+          <img src="assets/images/banner-netscape.svg" alt="Netscape & Retro Ad" class="banner-img">
+        </div>
+      </header>
+
+      <nav class="topnav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#guestbook">Guestbook</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="marquee-strip" aria-hidden="true">
+        <div class="track">
+          ⚠️ Y2K advisory: check timestamp • Netscape nostalgia sale • WARNING: vintage content • site best viewed in 800x600 • ⚠️ 
+          ⚠️ Y2K advisory: check timestamp • Netscape nostalgia sale • WARNING: vintage content • site best viewed in 800x600 • ⚠️ 
+        </div>
+      </div>
+
+      <main class="main-grid">
+        <section id="about" class="panel about">
+          <h2>About</h2>
+          <p class="lead">Jesús Velázquez — Software Engineer</p>
+          <ul class="info">
+            <li><strong>Email:</strong> <a href="mailto:maple.view253@eagereverest.com">maple.view253@eagereverest.com</a></li>
+            <li><strong>Location:</strong> Mexico (UTC-6)</li>
+            <li><strong>Pronouns:</strong> he/him</li>
+          </ul>
+
+          <hr class="retro-rule">
+
+          <p>Welcome to my personal corner with retro aesthetics — a modern reinterpretation of 90s and early 2000s sites. Here I showcase some public projects and interesting tools.</p>
+        </section>
+
+        <section id="projects" class="panel projects">
+          <h2>Featured Projects</h2>
+          <div class="project-list">
+            <article class="project">
+              <h3>LaTeX Thesis Template</h3>
+              <p class="proj-desc">An open-source LaTeX template for university theses, forked from Cambridge's template. It has now been expanded to two extra universities.</p>
+              <p class="tech">📦 LaTeX</p>
+              <p class="links">:octocat: <a href="https://github.com/Tepexic/Tesis-UNAM" target="_blank">github.com/Tepexic/Tesis-UNAM</a></p>
+            </article>
+
+            <article class="project">
+              <h3>Consulta Popular</h3>
+              <p class="proj-desc">A decentralized full-stack application to mimic Mexico's referendum on presidential mandate. Smart contract deployed in the Rinkeby network.</p>
+              <p class="tech">📦 Vue.js, TailwindCSS, Javascript, HardHat, Solana, Vuetify</p>
+              <p class="links">🔗 <a href="https://consulta-popular.netlify.app" target="_blank">consulta-popular.netlify.app</a> • :octocat: <a href="https://github.com/Tepexic/consulta-popular" target="_blank">github.com/Tepexic/consulta-popular</a></p>
+            </article>
+
+            <article class="project">
+              <h3>Tip Calculator PWA</h3>
+              <p class="proj-desc">A Progressive Web App of a simple tip calculator made in Vue, with range sliders for tip % and number of people to split the check with.</p>
+              <p class="tech">📦 Vue.js, TailwindCSS, Local Storage, PWA</p>
+              <p class="links">🔗 <a href="https://propina.netlify.app" target="_blank">propina.netlify.app</a> • :octocat: <a href="https://github.com/Tepexic/tip-calculator-vue-pwa" target="_blank">github.com/Tepexic/tip-calculator-vue-pwa</a></p>
+            </article>
+          </div>
+        </section>
+
+        <aside class="panel sidebar">
+          <div class="widget hits">
+            <h4>Hit counter</h4>
+            <div id="hitcount">—</div>
+          </div>
+
+          <div class="widget underconstruction">
+            <p>⚠️ <strong>Under construction</strong> — retro site in modern reinterpretation</p>
+          </div>
+
+          <div class="widget links">
+            <h4>Retro links</h4>
+            <ul>
+              <li><a href="#">Donate (GeoCities-era)</a></li>
+              <li><a href="#">Old log (txt)</a></li>
+            </ul>
+          </div>
+        </aside>
+
+        <section id="guestbook" class="panel guestbook">
+          <h2>Guestbook</h2>
+          <form id="guestbook-form">
+            <label for="name">Name</label>
+            <input id="name" name="name" placeholder="Your name" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Leave a message" rows="3" required></textarea>
+
+            <div class="form-row">
+              <button type="submit">Sign guestbook</button>
+              <button id="clear-guestbook" type="button" class="danger">Clear</button>
+            </div>
+          </form>
+
+          <div id="guestbook-entries" class="entries"></div>
+        </section>
+
+        <section id="contact" class="panel contact">
+          <h2>Contact</h2>
+          <p>Email: <a href="mailto:maple.view253@eagereverest.com">maple.view253@eagereverest.com</a></p>
+          <p>If you want to collaborate or have an idea, write to me!</p>
+        </section>
+
+      </main>
+
+      <footer class="site-footer">
+        <p>© 2025 Jesús Velázquez — retro-modernized style (90s / early 2000s) · Deploy: GitHub Pages</p>
+        <p><small>Built with ❤️, HTML, CSS and JS — responsive & accessible</small></p>
+      </footer>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>

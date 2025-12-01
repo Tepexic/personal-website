@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="72" viewBox="0 0 600 72">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff9ccf" />
+      <stop offset="1" stop-color="#00e5ff" />
+    </linearGradient>
+    <style>
+      <![CDATA[
+      .t{font-family:'Press Start 2P', monospace; font-size:22px; fill:url(#g1); stroke:#071b1f; stroke-width:1;}
+      .glow{filter: drop-shadow(0 2px rgba(0,0,0,.8));}
+      @keyframes glow { 0% {opacity:1} 50% {opacity:.6} 100% {opacity:1}}
+      .blink { animation: glow 1s linear infinite }
+      ]]>
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#071a1f" rx="4"/>
+  <text x="20" y="40" class="t glow">⚠️ Y2K WARNING — CHECK YOUR CLOCKS</text>
+  <g transform="translate(420,10)">
+    <rect x="0" y="0" width="160" height="44" rx="4" fill="#0b2540" stroke="#2ad6ff"/>
+    <text x="8" y="28" fill="#fff" font-family="Roboto Mono" font-size="12">Click for retro-blink</text>
+  </g>
+</svg>
